@@ -1,0 +1,47 @@
+{
+  "manifest_version": "1.0",
+  "org": "danijar",
+  "repo": "sets",
+  "versions": [
+    {
+      "commit": "5e74e6497d7e44680971a881aa945bfa6c8bfde1",
+      "parsed_at": "2026-04-09T17:22:39.707100+00:00",
+      "tag": "v0.3.0",
+      "filetree": "filetree/5e74e6497d7e44680971a881aa945bfa6c8bfde1.nq.gz",
+      "blobs": [
+        "blob/bea5ea16cf4df3687644c99dab5e4225aabb50cd.nq.gz",
+        "blob/48aaed3b2726c77742f9c7a8eb76d963e24250a3.nq.gz",
+        "blob/ad3e4ceab296faa3ee98fb2b58e77a6093ab9d0d.nq.gz",
+        "blob/8cff95108975f93ba78f5cf6df73d136bbf73caf.nq.gz",
+        "blob/f3fd335239126face67bcb5a5c4cfa596b15f570.nq.gz",
+        "blob/4f707c4395f57fc3a1cca0a25b44eb708b95c387.nq.gz",
+        "blob/ec25506cacbb7e5b31b78bc39f9febe44511c5ab.nq.gz",
+        "blob/5b1f60fe8c3a6a55ab2aa2e44fa18aba2c015151.nq.gz",
+        "blob/b1c04d2c734f5c0fc9ef278d05ecfac35af89176.nq.gz",
+        "blob/546462890ce8b3321cdb5a0b2d18e1eb2e7cc877.nq.gz",
+        "blob/82d53ccbf3d339f08ecc11c9659d8307c03afd3a.nq.gz",
+        "blob/1e4669f46aa890bb0115a9e8419e4c038b262dd0.nq.gz",
+        "blob/28b35d990757bef5906cb06231d3329f81704011.nq.gz",
+        "blob/e5dfaa61b555106e307a281537b333fed0dd360c.nq.gz",
+        "blob/0a96bd4abccaf1fc781ae6312d4d5b81a927ad47.nq.gz",
+        "blob/7f94d664ddbf64fdc2d18bccb2781ad3a574544e.nq.gz",
+        "blob/36cc51c0ab0a2f8c8968f5f4867c325ee59ef27f.nq.gz",
+        "blob/788cd4407eefd5ebccba415cfaeea58663dd994f.nq.gz",
+        "blob/ac2994250a70eb791949e5150354f61fe72b7584.nq.gz",
+        "blob/cc8adb95032e8c5b945d2e8406426835dc5d6da5.nq.gz",
+        "blob/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391.nq.gz",
+        "blob/798b922b1b74a953312a648d388613a058d9ae76.nq.gz",
+        "blob/d445ba6666ff0e1d799c3899dd02b2c3a49f72fe.nq.gz",
+        "blob/2fb248f66e9f693e0277b9e24e2f1e87b90bc1b5.nq.gz",
+        "blob/abacf033348c686edc4c1914b962475e52cf4aa5.nq.gz",
+        "blob/719c13aec67c7f7be2cc41fef8b66604d48bb8f6.nq.gz",
+        "blob/5538894c08f17514826cf011087c134f2cdf37bd.nq.gz"
+      ]
+    }
+  ],
+  "commit": "commit/commit.nq.gz",
+  "branch": "branch/branch.nq.gz",
+  "tag": "tag/tag.nq.gz",
+  "issue": "issue/issue.nq.gz",
+  "pr": "pr/pr.nq.gz"
+}
